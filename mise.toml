@@ -12,7 +12,7 @@ python = "3.15.2"
 "pipx:yamllint" = "1.38.0"
 "npm:markdownlint-cli2" = "0.24.2"
 actionlint = "1.7.12"
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 # Runs the pre-push hook, and the pkl config it reads.
 hk = "2.15.0"
 pkl = "0.33.1"
