@@ -17,6 +17,9 @@ rolldown into a single file in `dist/`.
 
 ## Checks
 
+- `mise run check` is the whole check. It installs from the lockfile, then runs
+  the lint and type check, the tests and the build. It leaves out
+  `mise run format:check`, which fails on files not yet formatted.
 - `pnpm lint`, `pnpm test`, `pnpm build` and `pnpm format` (`prettier --write`).
 - The hk pre-push hook (`hk.pkl`) runs Markdown, YAML, Actions and shell lints,
   plus oxlint, on the files a push changes. Run `hk check <files>` to check by

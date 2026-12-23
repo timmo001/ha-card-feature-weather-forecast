@@ -16,3 +16,36 @@ shellcheck = "0.12.0"
 # Runs the pre-push hook, and the pkl config it reads.
 hk = "2.17.0"
 pkl = "0.33.2"
+
+[tasks.install]
+description = "Install dependencies"
+run = "pnpm install --frozen-lockfile"
+
+[tasks.lint]
+description = "Lint and type check with the shared Oxlint rules"
+depends = ["install"]
+run = "pnpm run lint"
+
+[tasks.format]
+description = "Format the repository"
+depends = ["install"]
+run = "pnpm run format"
+
+[tasks."format:check"]
+description = "Check formatting without writing"
+depends = ["install"]
+run = "pnpm exec prettier --check ."
+
+[tasks.build]
+description = "Build the card into dist/"
+depends = ["install"]
+run = "pnpm run build"
+
+[tasks.test]
+description = "Run the unit tests"
+depends = ["install"]
+run = "pnpm run test"
+
+[tasks.check]
+description = "Lint, test and build"
+depends = ["lint", "test", "build"]
