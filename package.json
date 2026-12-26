@@ -7,7 +7,7 @@
   "scripts": {
     "start": "rolldown -c --watch",
     "build": "rolldown -c",
-    "test": "vitest run",
+    "test": "vitest run --dir src",
     "format": "prettier --write .",
     "publish-to-local": "bash ./scripts/publish-to-local.sh",
     "lint": "oxlint"
