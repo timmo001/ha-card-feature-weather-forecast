@@ -26,8 +26,8 @@ rolldown into a single file in `dist/`.
   hand, and `hk validate` after editing `hk.pkl`.
 - CI runs HACS validation, lint and build from the shared workflows in
   `timmo001/workflows`.
-- Renovate extends `timmo001/renovate-config`, and `renovate-automerge.yml`
-  merges the updates that pass.
+- Upkeep applies the dependency updates, following `renovate.json`, which extends
+  `timmo001/renovate-config`.
 
 ## Releases
 
