@@ -40,4 +40,3 @@ rolldown into a single file in `dist/`.
 
 - Agent permissions are in `opencode.json` and `.claude/settings.json`. Don't
   edit `.opencode/opencode.jsonc`, which is generated.
-- Only commit or push when asked.
