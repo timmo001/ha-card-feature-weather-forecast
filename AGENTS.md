@@ -24,7 +24,7 @@ rolldown into a single file in `dist/`.
 - The hk pre-push hook (`hk.pkl`) runs Markdown, YAML, Actions and shell lints,
   plus oxlint, on the files a push changes. Run `hk check <files>` to check by
   hand, and `hk validate` after editing `hk.pkl`.
-- CI runs HACS validation, lint and build from the shared workflows in
+- CI runs Marketplace validation, lint and build from the shared workflows in
   `timmo001/workflows`.
 - Upkeep applies the dependency updates, following `renovate.json`, which extends
   `timmo001/renovate-config`.
