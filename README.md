@@ -50,6 +50,7 @@ pnpm publish-to-local
 ```
 
 This builds and syncs `dist/ha-card-feature-weather-forecast.js` to `/config/www/community/ha-card-feature-weather-forecast/` on the remote.
+
 <!-- ha-marketplace:exclude-end -->
 
 ## Usage
